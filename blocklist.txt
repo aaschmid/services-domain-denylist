@@ -1,4 +1,4 @@
-# Generated 2026-12-21 by generate_denylist.py
+# Generated 2026-12-28 by generate_denylist.py
 # Source: [AdGuard HostlistsRegistry](https://adguardteam.github.io/HostlistsRegistry/assets/services.json)
 # Stats: 104 services, 1518 raw rules, 13 skipped, 1496 domains
 32red.co.uk
